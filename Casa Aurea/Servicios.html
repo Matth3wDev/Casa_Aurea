@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Casa Aurea Hotel</title>
+   <script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+        prefix: 'tw-',
+        corePlugins: {
+            preflight: false
+        }
+    }
+</script>
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-hotel"></i> Casa Aurea
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="acerca.html">Acerca de</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1>Nuestros Servicios</h1>
+            <p class="lead">Experiencias diseñadas para tu máximo confort y satisfacción</p>
+        </div>
+    </section>
+
+    <!-- Servicios Principales -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="section-title">Servicios de Hospedaje</h2>
+                    <p class="lead">Comodidad y lujo en cada detalle</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=400&h=250&fit=crop" alt="Habitación Estándar">
+                        <div class="service-card-body">
+                            <h4>Habitaciones Estándar</h4>
+                            <p>Espacios acogedores con todas las comodidades necesarias para tu descanso.</p>
+                            <ul class="service-list">
+                                <li><i class="fas fa-check"></i> Cama King o Queen Size</li>
+                                <li><i class="fas fa-check"></i> WiFi de alta velocidad</li>
+                                <li><i class="fas fa-check"></i> TV por cable</li>
+                                <li><i class="fas fa-check"></i> Aire acondicionado</li>
+                                <li><i class="fas fa-check"></i> Minibar</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=250&fit=crop" alt="Suite Ejecutiva">
+                        <div class="service-card-body">
+                            <h4>Suites Ejecutivas</h4>
+                            <p>Amplios espacios ideales para viajeros de negocios y ejecutivos.</p>
+                            <ul class="service-list">
+                                <li><i class="fas fa-check"></i> Sala de estar separada</li>
+                                <li><i class="fas fa-check"></i> Escritorio de trabajo</li>
+                                <li><i class="fas fa-check"></i> Balcón privado</li>
+                                <li><i class="fas fa-check"></i> Servicio de habitaciones 24h</li>
+                                <li><i class="fas fa-check"></i> Cafetera Nespresso</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&h=250&fit=crop" alt="Suite Presidencial">
+                        <div class="service-card-body">
+                            <h4>Suite Presidencial</h4>
+                            <p>El máximo lujo y exclusividad con servicios personalizados.</p>
+                            <ul class="service-list">
+                                <li><i class="fas fa-check"></i> 2 habitaciones + sala</li>
+                                <li><i class="fas fa-check"></i> Jacuzzi privado</li>
+                                <li><i class="fas fa-check"></i> Mayordomo personal</li>
+                                <li><i class="fas fa-check"></i> Vista panorámica</li>
+                                <li><i class="fas fa-check"></i> Cocina equipada</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Adicionales -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="section-title">Servicios Adicionales</h2>
+                    <p class="lead">Amenidades para hacer tu estancia perfecta</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="feature-box">
+                        <i class="fas fa-utensils service-icon"></i>
+                        <h4>Restaurante Gourmet</h4>
+                        <p>Cocina internacional y local preparada por chefs expertos. Desayuno buffet incluido.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="feature-box">
+                        <i class="fas fa-spa service-icon"></i>
+                        <h4>Spa & Bienestar</h4>
+                        <p>Tratamientos de relajación, masajes terapéuticos y terapias de bienestar.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="feature-box">
+                        <i class="fas fa-swimming-pool service-icon"></i>
+                        <h4>Piscina & Gimnasio</h4>
+                        <p>Piscina climatizada al aire libre y gimnasio con equipamiento de última generación.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="feature-box">
+                        <i class="fas fa-briefcase service-icon"></i>
+                        <h4>Salas de Conferencias</h4>
+                        <p>Espacios para eventos empresariales con tecnología audiovisual completa.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="feature-box">
+                        <i class="fas fa-car service-icon"></i>
+                        <h4>Transporte</h4>
+                        <p>Servicio de traslado al aeropuerto y renta de vehículos de lujo.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="feature-box">
+                        <i class="fas fa-concierge-bell service-icon"></i>
+                        <h4>Concierge 24/7</h4>
+                        <p>Asistencia permanente para reservas, tours y cualquier necesidad especial.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="feature-box">
+                        <i class="fas fa-wifi service-icon"></i>
+                        <h4>WiFi Premium</h4>
+                        <p>Internet de alta velocidad gratuito en todas las instalaciones del hotel.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="feature-box">
+                        <i class="fas fa-shield-alt service-icon"></i>
+                        <h4>Seguridad 24/7</h4>
+                        <p>Vigilancia constante y cajas de seguridad en todas las habitaciones.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours y Experiencias -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="section-title">Tours y Experiencias</h2>
+                    <p class="lead">Descubre lo mejor de Costa Rica</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1518709594023-6eab9bab7b23?w=400&h=250&fit=crop" alt="Tour Volcán">
+                        <div class="service-card-body">
+                            <h4>Tour Volcanes</h4>
+                            <p>Explora los impresionantes volcanes de Costa Rica con guías expertos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=250&fit=crop" alt="Tour Playas">
+                        <div class="service-card-body">
+                            <h4>Playas Paradisíacas</h4>
+                            <p>Visita las mejores playas del Pacífico y el Caribe costarricense.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=400&h=250&fit=crop" alt="Aventura">
+                        <div class="service-card-body">
+                            <h4>Aventuras Extremas</h4>
+                            <p>Canopy, rafting, rappel y más actividades llenas de adrenalina.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="testimonials-section py-5 text-center">
+        <div class="container">
+            <h2 class="text-white mb-4">¿Listo para vivir una experiencia inolvidable?</h2>
+            <p class="lead text-white mb-4">Reserva ahora y disfruta de nuestros servicios exclusivos</p>
+            <a href="contacto.html" class="btn btn-lg" style="background-color: var(--primary-color); color: white; border: none;">Hacer una Reserva</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-hotel"></i> Casa Aurea</h5>
+                    <p>Tu hogar lejos de casa. Ofrecemos experiencias únicas de hospitalidad con el más alto estándar de calidad.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="acerca.html">Acerca de</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contacto</h5>
+                    <p><i class="fas fa-map-marker-alt"></i> Avenida Principal 123, San José, Costa Rica</p>
+                    <p><i class="fas fa-phone"></i> +506 2222-3333</p>
+                    <p><i class="fas fa-envelope"></i> info@casaaurea.com</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2024 Casa Aurea Hotel. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
